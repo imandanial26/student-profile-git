@@ -1,6 +1,6 @@
-important Git command:
+important Git Command:
 git init
-git add
+got add
 git commit
 git status
 git log
